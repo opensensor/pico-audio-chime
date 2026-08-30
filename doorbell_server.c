@@ -145,7 +145,7 @@ static err_t http_recv_callback(void *arg, struct tcp_pcb *pcb, struct pbuf *p, 
         for (int i = 0; i < DOORBELL_COUNT && len < sizeof(response) - 200; i++) {
             len += snprintf(response + len, sizeof(response) - len,
                 "<button class=\"btn\" onclick=\"trigger(%d)\">%d. %s</button>",
-                i, i + 1, get_doorbell_name((doorbell_type_t)i));
+                i, i, get_doorbell_name((doorbell_type_t)i));
         }
 
         // JavaScript and closing tags

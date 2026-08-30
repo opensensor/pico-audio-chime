@@ -28,7 +28,6 @@
 #include "hardware/clocks.h"
 #include "pico/stdlib.h"
 #include <stdlib.h>
-#include "speech_samples.h"
 
 void set_frequency(uint32_t frequency)
 {

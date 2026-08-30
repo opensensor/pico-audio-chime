@@ -103,7 +103,7 @@ int main()
     {
         for(doorbell_type_t db = 0; db < DOORBELL_COUNT; db++)
         {
-            printf("Playing doorbell %d: %s\n", db + 1, get_doorbell_name(db));
+            printf("Playing doorbell %d: %s\n", db, get_doorbell_name(db));
             play_doorbell(g_samples_vol, db);
             sleep_ms(2000);
         }
